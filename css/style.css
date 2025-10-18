@@ -1,0 +1,290 @@
+/* Start Global Rules */
+:root {
+    --color-light-gray: #F4F4F4;
+    --color-black: black;
+    --color-white: white;
+    --color-overlay-dark: rgba(0, 0, 0, 0.65);
+    --color-overlay-light: rgba(0, 0, 0, 0.3);
+    --color-overlay-white: rgba(255, 255, 255, 0.95);
+    --color-dark-gray: #5B5B5B;
+    --color-gray-bg: rgb(244, 244, 244);
+    --color-footer-text: rgb(116, 129, 130);
+    --color-indicator-gray: #c3c3c3;
+}
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    transition: 1s;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+    font-family: "Montserrat", sans-serif;
+}
+.Services-section,.Testimonials-section,.Our-Team-Section{
+    background-color: #f4f4f482;
+}
+/* End Global Rules */
+/* Start Header Section */
+nav {
+    background-color: var(--color-overlay-dark);
+}
+
+.letter-spacing-1px {
+    letter-spacing: 1px;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+body>header {
+    background: linear-gradient(180deg, var(--color-overlay-dark) 100%), url("../images/bg.jpg") center / cover fixed;
+}
+
+header>h5 {
+    font-size: 3.5rem;
+}
+
+header>h1 {
+    font-size: 3rem;
+}
+
+header>.container>a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    text-align: center;
+    background: var(--color-overlay-light);
+}
+.navbar-nav .nav-link.active{
+    border-bottom: 1px solid var(--color-white);
+}
+/* End Header Section */
+/* Start About Section */
+.About-section .container .row .col-md-4 section {
+    position: relative;
+
+}
+
+.About-section .container .row .col-md-4 section::before {
+    content: "";
+    width: 50%;
+    height: 100%;
+    background-image: url("../images/dots.png");
+    position: absolute;
+    z-index: -999;
+    left: -47px;
+    bottom: -21px;
+}
+
+.About-section .container .row .col-md-6 section .progress {
+    height: 25px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+}
+
+.About-section .container .row .col-md-6 section .btn {
+    padding: 10px;
+}
+
+.About-section .container .row .col-md-6 section .CV-btn {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    transition: 0.5s;
+}
+
+.About-section .container .row .col-md-6 section .CV-btn:hover {
+    background: var(--color-white);
+    border: 1px var(--color-black) solid;
+    color: var(--color-black);
+}
+
+.About-section .container .row .col-md-6 section .Contact-me-btn {
+    background-color: var(--color-white);
+    border: 1px var(--color-black) solid;
+    color: var(--color-black);
+    transition: 0.5s;
+}
+
+.About-section .container .row .col-md-6 section .Contact-me-btn:hover {
+    background: var(--color-black);
+    color: var(--color-white);
+}
+
+.section-header h2{
+    width: fit-content;
+    position: relative;
+    font-size: 3rem;
+    font-weight: 900;
+}
+.section-header h2::before {
+    content: "";
+    width: 110%;
+    height: 44%;
+    background-image: url(../images/dots.png);
+    position: absolute;
+    z-index: -999;
+    left: -12px;
+    bottom: 5px;
+}
+/* End About Section */
+/* Start Services Section */
+.Services-section .icon-container{
+    width: 75px;
+    height: 75px;
+    background-color: var(--color-light-gray);
+    transition: 0.5s;
+}
+.Services-section .col-md-4:hover .icon-container{
+    background-color: var(--color-black);
+    color: var(--color-white);
+}
+.Services-section .col-md-4 > div{
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 30px -8px
+}
+/* End Services Section */
+/* Start Portfolio Section */
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    background-color: transparent;
+    border-radius: 0;
+    color: var(--color-black);
+    position: relative;
+    border-bottom: 2px var(--color-black) solid ;
+}
+
+.img-overlay{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    width: 88%;
+    height: 95%;
+    top: 3%;
+    left: 6%;
+    transform: translateY(103%);
+    background: var(--color-overlay-white);
+    transition: 0.5s;
+}
+.img-overlay > span a{
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 50%;
+    background-color: var(--color-black);
+    color: var(--color-white);
+    transition: 0.3s;
+}
+.img-overlay > span a:hover{
+    background-color: transparent;
+    border: 1px var(--color-black) solid;
+    color: var(--color-black)
+}
+.Portfolio-section .col-md-4:hover .img-overlay{
+    transform: translateY(0%);
+}
+/* End Portfolio Section */
+/* Start Testimonials Section */
+
+.Testimonials-section .carousel-item-container img{
+    width: 100px;
+    height: 100px;
+}
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--color-indicator-gray);
+    transition: 0.3s;
+}
+.carousel-indicators [data-bs-target]:hover{
+    opacity: 1;
+}
+/* End Testimonials Section */
+/* Start Our-Team Section */
+.img-label{
+    background-color: var(--color-dark-gray);
+}
+.Our-Team-Section .over-lay{
+    background-color: #fefcfbec;
+    opacity: 0;
+    position: absolute;
+    width: 96%;
+    height: 96%;
+    left: 2%;
+    top: 2%;
+    transform: rotatey(180deg);
+    transition: 1s;
+}
+.Our-Team-Section .col-md-4:hover .over-lay{
+    opacity: 1;
+    transform: rotatey(360deg);
+}
+.Our-Team-Section .col-md-4 .img-container img{
+    transition: 0.5s;
+}
+.Our-Team-Section .col-md-4 .img-container:hover img{
+    transform: scale(1.1);
+}
+.Our-Team-Section .over-lay > a{
+    padding: 10px;
+    background-color: var(--color-black);
+    color: var(--color-white);
+    transition: 0.3s;
+}
+.Our-Team-Section .over-lay > a:hover{
+    background-color: var(--color-white);
+    border: 1px var(--color-black) solid;
+    color: var(--color-black);
+}
+/* End Our-Team Section */
+/* Start Contact-Us Section */
+.icon-holder{
+    padding: 25px 20px;
+    background: var(--color-gray-bg);
+    transition: 0.5s;
+}
+.Contact-Us-Section .col-md-4 > div:hover .icon-holder {
+    background: var(--color-black);
+    color: var(--color-white);
+}
+#form_name , #form_email ,#form_message{
+    width: 100%;
+    padding:10px;
+    background-color: var(--color-light-gray);
+    border: none;
+    border-radius: 5px;
+}
+#form_message{
+    min-height: 200px;
+    max-height: 300px;
+}
+.Contact-Us-Section .Submit-BTN{
+    background-color: var(--color-black);
+    color: var(--color-white);
+    transition: 0.3s;
+}
+.Contact-Us-Section .Submit-BTN:hover{
+    background-color: var(--color-white);
+    border: 1px var(--color-black) solid;
+    color: var(--color-black);
+}
+/* End Contact-Us Section */
+/* Start Dooter Section */
+footer p{
+    color: var(--color-footer-text);
+}
+/* End Dooter Section */
